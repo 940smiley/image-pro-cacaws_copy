@@ -30,7 +30,7 @@
     "exiftool-vendored": "^39.5.0",
     "framer-motion": "^15.0.2",
     "jszip": "^3.10.2",
-    "lucide-react": "^1.90.0",
+    "lucide-react": "^1.91.0",
     "pdf-lib": "^1.17.1",
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
@@ -41,7 +41,7 @@
   "devDependencies": {
     "@eslint/js": "^10.0.1",
     "@tailwindcss/postcss": "^4.3.5",
-    "@tauri-apps/cli": "^2.13.0",
+    "@tauri-apps/cli": "^2.13.1",
     "@types/node": "^26.6.12",
     "@types/react": "^19.3.3",
     "@types/react-dom": "^19.3.0",
